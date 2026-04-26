@@ -1,0 +1,10 @@
+streamlit==1.40.2
+openai==1.59.7
+chromadb==0.5.23
+pymupdf==1.25.1
+python-dotenv==1.0.1
+plotly==5.24.1
+pandas==2.2.3
+pydantic==2.10.4
+python-dateutil==2.9.0.post0
+reportlab==4.2.5
